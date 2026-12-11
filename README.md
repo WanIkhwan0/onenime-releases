@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="logo.svg" width="120" alt="OneNime logo">
+
 # OneNime
 
 **Nonton anime, donghua, dan anime movie — simpel, cepat, gratis.**
