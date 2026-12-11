@@ -1,44 +1,32 @@
-<div align="center">
+<p align="center">
+  <img src="logo.svg" width="120" alt="OneNime">
+</p>
 
-<img src="logo.svg" width="120" alt="OneNime logo">
+<h1 align="center">OneNime</h1>
 
-# OneNime
-
-**Nonton anime, donghua, dan anime movie — simpel, cepat, gratis.**
-
-Repository ini berisi file rilis resmi OneNime (APK) dan info versi
-untuk fitur update di dalam aplikasi.
-
-</div>
-
----
+<p align="center">Nonton anime, donghua, dan movie anime dalam satu aplikasi Android.</p>
 
 ## Download
 
-APK terbaru tersedia di halaman **[Releases](https://github.com/WanIkhwan0/onenime-releases/releases)**.
+Unduh **OneNime.apk** dari halaman [Releases](https://github.com/WanIkhwan0/onenime-releases/releases), lalu install di HP Android kamu.
 
-1. Download file `OneNime.apk` dari rilis terbaru
-2. Install di HP Android kamu
-3. Login dengan akun Google
-4. Selamat nonton
-
-> Kalau muncul peringatan "install dari sumber tidak dikenal",
-> izinkan dulu untuk browser/file manager yang kamu pakai. Itu normal
-> untuk aplikasi di luar Play Store.
+Kalau muncul peringatan "install dari sumber tidak dikenal", izinkan dulu untuk browser atau file manager yang kamu pakai — itu normal untuk APK di luar Play Store.
 
 ## Update
 
-OneNime punya fitur update bawaan. Kalau ada versi baru, aplikasi akan
-menampilkan popup update saat dibuka — tinggal tap **Download**,
-tunggu selesai, lalu **Install**. Tidak perlu download manual lagi,
-dan data tontonanmu tetap aman.
+OneNime mengecek update sendiri setiap aplikasi dibuka. Kalau ada versi baru, muncul popup di tengah layar: tekan **Download**, tunggu selesai, lalu tekan **Install**. Data kamu (riwayat, daftar tersimpan, akun) tetap aman, tidak perlu uninstall.
 
 ## Fitur
 
-- Katalog anime, donghua, dan anime movie dengan subtitle Indonesia
+- Katalog anime, donghua, dan movie anime
 - Jadwal rilis harian
-- Lanjut nonton (riwayat tersimpan di akun Google)
+- Trending mingguan
+- Riwayat tontonan dan lanjut menonton
+- Daftar tersimpan
+- Download episode untuk ditonton offline
+- Login Google, data tersinkron per akun
 - Notifikasi episode baru
-- Daftar simpan
-- Pencarian dan filter genre
 
+## Versi
+
+- **v1.0.0** — rilis pertama
