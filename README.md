@@ -42,7 +42,3 @@ dan data tontonanmu tetap aman.
 - Daftar simpan
 - Pencarian dan filter genre
 
-## Catatan
-
-- OneNime gratis. APK ini tidak untuk diperjualbelikan.
-- Kode sumber aplikasi tidak berada di repository ini.
